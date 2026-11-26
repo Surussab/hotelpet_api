@@ -37,7 +37,7 @@ CREATE TABLE pets (
 INSERT INTO tutores (id, nome, telefone, email, cpf_cnpj) VALUES
   (1, 'Ana',           '47999990000', NULL, NULL),
   (2, 'Carlos',        '47988880000', NULL, NULL),
-  (3, 'Arthur Prants', '47676767676', 'prantsdaresenha67@gmail.com', '90184791758');
+  (3, 'Arthur Prants', '47020202221', 'surussab@gmail.com', '90184791758');
 
 INSERT INTO pets (id, nome, especie, tutor_id) VALUES
   (1, 'Safira', 'Cachorro', 1),
